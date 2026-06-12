@@ -1,0 +1,16 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07397F"/>
+      <stop offset="1" stop-color="#0CA8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="26" fill="url(#bg)"/>
+  <rect x="70" y="95" width="1060" height="510" rx="20" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.42)"/>
+  <rect x="120" y="165" width="580" height="32" rx="8" fill="#D5EEFF"/>
+  <rect x="120" y="220" width="450" height="22" rx="6" fill="#9CD8FF"/>
+  <rect x="120" y="318" width="260" height="190" rx="12" fill="#0E4E9B"/>
+  <rect x="410" y="318" width="260" height="190" rx="12" fill="#0E4E9B"/>
+  <rect x="700" y="318" width="350" height="190" rx="12" fill="#0E4E9B"/>
+  <text x="120" y="130" fill="#FFFFFF" font-size="36" font-family="Segoe UI, Arial">PrimeCart Commerce</text>
+</svg>

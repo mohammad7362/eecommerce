@@ -1,0 +1,15 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="700" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C3C82"/>
+      <stop offset="1" stop-color="#16A2FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="26" fill="url(#bg)"/>
+  <rect x="70" y="90" width="1060" height="520" rx="22" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.34)"/>
+  <rect x="126" y="152" width="470" height="210" rx="14" fill="#0C4F9E"/>
+  <rect x="624" y="152" width="450" height="96" rx="12" fill="#0C4F9E"/>
+  <rect x="624" y="266" width="450" height="96" rx="12" fill="#0C4F9E"/>
+  <rect x="126" y="388" width="948" height="170" rx="14" fill="#0C4F9E"/>
+  <text x="126" y="134" fill="#FFFFFF" font-size="36" font-family="Segoe UI, Arial">BuildFlow Operations Portal</text>
+</svg>
